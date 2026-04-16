@@ -1,0 +1,9 @@
+{
+  "slug": "gradient-descent",
+  "title": "Gradient Descent",
+  "description": "Drop a ball anywhere on a loss landscape. Crank the learning rate too high and watch it explode.",
+  "domain": "machine-learning",
+  "tags": ["optimization", "loss", "training"],
+  "difficulty": "medium",
+  "featured": true
+}

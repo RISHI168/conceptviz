@@ -1,0 +1,9 @@
+{
+  "slug": "fourier-transform",
+  "title": "Fourier Transform",
+  "description": "Build any periodic signal by stacking sine waves. Drag the amplitude of each harmonic and watch the shape emerge.",
+  "domain": "mathematics",
+  "tags": ["signals", "frequencies", "calculus"],
+  "difficulty": "medium",
+  "featured": true
+}

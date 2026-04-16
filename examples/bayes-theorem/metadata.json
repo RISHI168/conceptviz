@@ -1,0 +1,9 @@
+{
+  "slug": "bayes-theorem",
+  "title": "Bayes' Theorem",
+  "description": "Why a positive test for a rare disease still usually means you're fine. Drag the base rate and test accuracy.",
+  "domain": "data-statistics",
+  "tags": ["probability", "inference", "medical testing"],
+  "difficulty": "easy",
+  "featured": true
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "softmax-temperature",
+  "title": "Softmax Temperature",
+  "description": "Why language models become unhinged at high temperatures. Drag the temperature and watch certainty melt.",
+  "domain": "machine-learning",
+  "tags": ["LLMs", "sampling", "distributions"],
+  "difficulty": "easy",
+  "featured": true
+}
