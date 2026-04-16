@@ -57,7 +57,7 @@ Contributors: see [`examples/README.md`](./examples/README.md) for a list of goo
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-org/conceptviz.git
+git clone https://github.com/RISHI168/conceptviz.git
 cd conceptviz
 npm install
 cp .env.example .env.local
